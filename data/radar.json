@@ -2,6 +2,121 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "crewai:468480383",
+      "source_id": "crewai",
+      "product": "CrewAI",
+      "category": "framework",
+      "title": "1.15.49",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.49",
+      "published_at": "2026-12-03T23:20:32Z",
+      "source_body_hash": "1c545676f835803ee99b780013aa2b4f2c06344a3e9fd8077275caf360e83aa9",
+      "keywords": [],
+      "excerpt": "## What's Changed ### Bug Fixes - Fix agent to offer state tools only when the agent may change a field. - Fix RAG…",
+      "version": "1.15.49",
+      "release_type": "release",
+      "content_hash": "cc43eab0af94631a567fbc90da6d8d66ae7c576c72c90bc4a592c7a44f2f09af",
+      "first_seen_at": "2026-12-04T01:10:55Z",
+      "updated_at": "2026-12-04T01:10:55Z",
+      "revision_count": 0
+    },
+    {
+      "id": "adk:468241724",
+      "source_id": "adk",
+      "product": "Google ADK",
+      "category": "framework",
+      "title": "v2.16.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
+      "published_at": "2026-12-03T19:30:36Z",
+      "source_body_hash": "6c5bc6aac58ac7ada4321368954611ee7dfb0036b6089bd6112f2f7dd0b60c05",
+      "keywords": [
+        "gemini",
+        "geminidecisionsclassifier"
+      ],
+      "excerpt": "## 2.16.0 (2026-12-03) ### Highlights This release adds grounding verification and multi-objective agent optimization, introduces Gemini Decisions API classification and Markdown s…",
+      "version": "v2.16.0",
+      "release_type": "release",
+      "content_hash": "db861eb5777e6cf6a0947264931f3f3f00181b1d58fc31126141b1d4b8a882cb",
+      "first_seen_at": "2026-12-04T01:10:55Z",
+      "updated_at": "2026-12-04T01:10:55Z",
+      "revision_count": 0
+    },
+    {
+      "id": "langfuse:468043296",
+      "source_id": "langfuse",
+      "product": "Langfuse",
+      "category": "evaluation",
+      "title": "v4.93.0",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.93.0",
+      "published_at": "2026-12-03T16:40:46Z",
+      "source_body_hash": "58558d74614a4f8e60795d75979d31b9c41150c960205d5d2d3ead68da860384",
+      "keywords": [],
+      "excerpt": "## What's Changed * fix(web): align facet chevrons and titles with option rows by @nmtrang29 in https://github.com/langfuse/langfuse/pull/21382 * fix(query-ast): bind different Map…",
+      "version": "v4.93.0",
+      "release_type": "release",
+      "content_hash": "45d1c78f2c45b87e4d2c9d5870a677d4819106196f5bc60c8d46694293ff7ab6",
+      "first_seen_at": "2026-12-04T01:10:55Z",
+      "updated_at": "2026-12-04T01:10:55Z",
+      "revision_count": 0
+    },
+    {
+      "id": "openai:2026-12-03",
+      "source_id": "openai",
+      "product": "OpenAI API",
+      "category": "model",
+      "title": "Feature Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_body_hash": "5293fa1c7767bf163288fffb3f980a26290d7ee50678a6906c38a0ced9ffc7d0",
+      "keywords": [],
+      "excerpt": "Feature Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the…",
+      "version": null,
+      "release_type": "feature",
+      "content_hash": "65b4c15ec5fab1a362fc102af85e8d8c8797a11081b4a4a89a2c32cd55179f8b",
+      "first_seen_at": "2026-12-04T01:10:55Z",
+      "updated_at": "2026-12-04T01:10:55Z",
+      "revision_count": 0
+    },
+    {
+      "id": "claude:2026-12-03",
+      "source_id": "claude",
+      "product": "Claude Platform",
+      "category": "model",
+      "title": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resour",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-3-2026",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_body_hash": "91c0073aa3d06e308ee90e84e5614397ef3f89e94494ee9dc36d16fe7646443c",
+      "keywords": [
+        "claude"
+      ],
+      "excerpt": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service…",
+      "version": null,
+      "release_type": "feature",
+      "content_hash": "9ab974aad9cc155f3e88a8f0f8454daf541c08787a1b8dcd20866feb8963323b",
+      "first_seen_at": "2026-12-04T01:10:55Z",
+      "updated_at": "2026-12-04T01:10:55Z",
+      "revision_count": 0
+    },
+    {
+      "id": "promptfoo:466995823",
+      "source_id": "promptfoo",
+      "product": "Promptfoo",
+      "category": "evaluation",
+      "title": "0.127.0",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+      "published_at": "2026-12-02T22:46:07Z",
+      "source_body_hash": "a0db6e8cdfbf57e6fd7204e499a76ed6be4fe7f92fa4577cacae0601f6e2a45b",
+      "keywords": [
+        "gemini"
+      ],
+      "excerpt": "## 0.127.0 (2026-12-02) ### ⚠ BREAKING CHANGES * **deps:** update proxy-agent and reject FTP-hosted PAC (#12614) * **deps:** Promptfoo requires Node.js ^22.22.2, ^24.15.0 or…",
+      "version": "0.127.0",
+      "release_type": "release",
+      "content_hash": "c3ecce384173a8a27861627798d5c08f016e6c4c41d927e311a1a01cf0e50c3c",
+      "first_seen_at": "2026-12-04T01:10:55Z",
+      "updated_at": "2026-12-04T01:10:55Z",
+      "revision_count": 0
+    },
+    {
       "id": "transformers:466646567",
       "source_id": "transformers",
       "product": "Transformers",
@@ -416,19 +531,22 @@
       "product": "Ollama",
       "category": "deployment",
       "title": "v0.40.20",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
       "published_at": "2026-11-28T23:06:39Z",
-      "source_body_hash": "ef2eef99eb0ab47923655be399a8fbd2517d26b2bb8494d8aadfcdd7a2cbe40c",
+      "source_body_hash": "d71d000f366f243ac711c27805850879b1c5ea209e82d3fa3eaeed37d05d8637",
       "keywords": [
-        "llama-server"
+        "chats",
+        "claude",
+        "gemma",
+        "llama.cpp"
       ],
-      "excerpt": "## What's Changed * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc…",
-      "version": "v0.40.20-rc1",
+      "excerpt": "## Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ```sh ollama run medgemma2 ```…",
+      "version": "v0.40.20",
       "release_type": "prerelease",
-      "content_hash": "e7b19a7f32b4b0ed8e2d395207001e15b015adc8f9826797b28e66de1ad726cc",
+      "content_hash": "a031c7a3e820d25e9ea39ff545d6c9410efa428314945314ee60de5f5db89813",
       "first_seen_at": "2026-11-29T07:37:50Z",
-      "updated_at": "2026-12-02T21:40:54Z",
-      "revision_count": 1
+      "updated_at": "2026-12-04T01:10:55Z",
+      "revision_count": 2
     },
     {
       "id": "deepagents:461911967",
@@ -16963,23 +17081,23 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 28,
+      "items_in_window": 29,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "claude": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 37,
+      "items_in_window": 38,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "gemini": {
       "status": "error",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
       "last_success_at": "2026-11-02T06:19:16Z",
       "error": "ValueError: No dated changelog entries found; parser requires review",
       "items_in_window": 16,
@@ -16987,136 +17105,136 @@
     },
     "transformers": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 16,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "openai-agents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 16,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "claude-agent": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 36,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langgraph": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 50,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "deepagents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 89,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "adk": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 11,
+      "items_in_window": 12,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "microsoft": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 17,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "pydantic-ai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 46,
+      "items_in_window": 44,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "crewai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 30,
+      "items_in_window": 29,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "mcp": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 4,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "a2a": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 0,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "llamaindex": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 2,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "qdrant": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 6,
+      "items_in_window": 5,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langfuse": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 80,
+      "items_in_window": 79,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "promptfoo": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
-      "items_in_window": 10,
+      "items_in_window": 11,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "ollama": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 28,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "vllm": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:40:54Z",
-      "last_success_at": "2026-12-02T21:40:54Z",
+      "last_attempt_at": "2026-12-04T01:10:55Z",
+      "last_success_at": "2026-12-04T01:10:55Z",
       "error": null,
       "items_in_window": 6,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
@@ -18119,6 +18237,6 @@
       "undated_ids": []
     }
   ],
-  "last_attempt_at": "2026-12-02T21:40:54Z",
-  "last_success_at": "2026-12-02T21:40:54Z"
+  "last_attempt_at": "2026-12-04T01:10:55Z",
+  "last_success_at": "2026-12-04T01:10:55Z"
 }
