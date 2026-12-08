@@ -2,6 +2,87 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "openai-agents:472770008",
+      "source_id": "openai-agents",
+      "product": "OpenAI Agents SDK",
+      "category": "framework",
+      "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "published_at": "2026-12-07T19:05:24Z",
+      "source_body_hash": "037114b9e545ae172da1a50940771beb943d4e7927ae9bf0099e46853322980f",
+      "keywords": [],
+      "excerpt": "# OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as `DOCKER_HOST` from the executor. Set `inherit_env=\"all\"` on `Sandbox`…",
+      "version": "v1.0.0-alpha.5",
+      "release_type": "prerelease",
+      "content_hash": "b64b0938c8dc6f910a316d7275d20e61b82ee236b334d8a51c1110bea70bf966",
+      "first_seen_at": "2026-12-08T10:59:24Z",
+      "updated_at": "2026-12-08T10:59:24Z",
+      "revision_count": 0
+    },
+    {
+      "id": "transformers:472603638",
+      "source_id": "transformers",
+      "product": "Transformers",
+      "category": "model",
+      "title": "Release v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "published_at": "2026-12-07T17:05:26Z",
+      "source_body_hash": "3a424e4a852b7e8c1e8a7bb13e82632ce6072bb8da55751da696d119c35fa841",
+      "keywords": [
+        "gpt-oss",
+        "qwen2-vl",
+        "qwen2.5-vl",
+        "qwen3-vl",
+        "qwen4",
+        "qwen4-exp",
+        "qwen4-moe",
+        "qwen4moe"
+      ],
+      "excerpt": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and…",
+      "version": "v5.27.0",
+      "release_type": "release",
+      "content_hash": "c78ab5e93e8c58d55644120080aaab5dec7e5ec05484bc90d2b1974383450a8e",
+      "first_seen_at": "2026-12-08T10:59:24Z",
+      "updated_at": "2026-12-08T10:59:24Z",
+      "revision_count": 0
+    },
+    {
+      "id": "deepagents:472625692",
+      "source_id": "deepagents",
+      "product": "Deep Agents",
+      "category": "framework",
+      "title": "deepagents-code==0.2.18",
+      "url": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.18",
+      "published_at": "2026-12-07T17:01:35Z",
+      "source_body_hash": "c323da65f7991be0165e37cfcb921035d88209f11cdeb3cf692978ed74e0098e",
+      "keywords": [],
+      "excerpt": "### Features - Show live installation progress during startup auto-updates (#8232). ### Bug Fixes - Display provider refusals instead of ending turns with an…",
+      "version": "deepagents-code==0.2.18",
+      "release_type": "release",
+      "content_hash": "9bd8e5c35bc9cf22632fb65f774e7133bd33f8c2b7719ff8deecb7d62cc63a85",
+      "first_seen_at": "2026-12-08T10:59:24Z",
+      "updated_at": "2026-12-08T10:59:24Z",
+      "revision_count": 0
+    },
+    {
+      "id": "langgraph:472456512",
+      "source_id": "langgraph",
+      "product": "LangGraph",
+      "category": "framework",
+      "title": "langgraph-cli==0.5.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+      "published_at": "2026-12-07T14:57:46Z",
+      "source_body_hash": "3596aa0f0260dfbab5c3b4f287ad1302d73c09c83d133ee7426ef5f1c70de8c8",
+      "keywords": [],
+      "excerpt": "Changes since cli==0.4.45 * release(cli): 0.5.0 (#10027) * chore(deps): bump the minor-and-patch group across 1 directory with 9 updates (#9988) * chore(deps): bump filelock…",
+      "version": "cli==0.5.0",
+      "release_type": "release",
+      "content_hash": "9b471f7ba25511088355589495c342fd7663c0f453dee7ee43ebd58ba494821d",
+      "first_seen_at": "2026-12-08T10:59:24Z",
+      "updated_at": "2026-12-08T10:59:24Z",
+      "revision_count": 0
+    },
+    {
       "id": "deepagents:471735834",
       "source_id": "deepagents",
       "product": "Deep Agents",
@@ -55,6 +136,24 @@
       "content_hash": "ef396875369283e92581fe7c63ff5af384c71c530b19ff0e0f0bda2e475711df",
       "first_seen_at": "2026-12-06T07:44:14Z",
       "updated_at": "2026-12-06T07:44:14Z",
+      "revision_count": 0
+    },
+    {
+      "id": "openai:2026-12-06",
+      "source_id": "openai",
+      "product": "OpenAI API",
+      "category": "model",
+      "title": "Update Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package,",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "published_at": "2026-12-06T00:00:00Z",
+      "source_body_hash": "10d4ef688128d30685df4e170af79ed9560a1332f219838ef67a6e74718db36d",
+      "keywords": [],
+      "excerpt": "Update Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "version": null,
+      "release_type": "deprecation",
+      "content_hash": "cc7b7e2d1ea938298556e1a7aea7808c1f1a727870f0c7e21ba1e1ba6b021608",
+      "first_seen_at": "2026-12-08T10:59:24Z",
+      "updated_at": "2026-12-08T10:59:24Z",
       "revision_count": 0
     },
     {
@@ -500,6 +599,24 @@
       "content_hash": "85cf8664a632944a1ea0a5ae0d4aa08b351f3ec544a3a72b34b52c1477b3eb0c",
       "first_seen_at": "2026-12-02T21:40:54Z",
       "updated_at": "2026-12-02T21:40:54Z",
+      "revision_count": 0
+    },
+    {
+      "id": "openai:2026-12-02",
+      "source_id": "openai",
+      "product": "OpenAI API",
+      "category": "model",
+      "title": "Update Released OpenAI Go SDK 4.0 with support for base64-encoded embeddings, improved request serialization, stronger authenticat",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "published_at": "2026-12-02T00:00:00Z",
+      "source_body_hash": "29314dfae69f56ad3b6a5d8a5dd1885146536dd10055a1af9a548ec3bf524e2d",
+      "keywords": [],
+      "excerpt": "Update Released OpenAI Go SDK 4.0 with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retir…",
+      "version": null,
+      "release_type": "deprecation",
+      "content_hash": "587d2195aa3ecd5292c2dc2715e2ac3c551262cfeb178fbcdf0a2ff7a93c55d6",
+      "first_seen_at": "2026-12-08T10:59:24Z",
+      "updated_at": "2026-12-08T10:59:24Z",
       "revision_count": 0
     },
     {
@@ -1474,6 +1591,24 @@
       "content_hash": "b479531f15f8896a4b61f4ab45b8dfc94dab6e2e3343da59cedc17c26493306f",
       "first_seen_at": "2026-11-22T06:59:58Z",
       "updated_at": "2026-11-22T06:59:58Z",
+      "revision_count": 0
+    },
+    {
+      "id": "openai:2026-11-21",
+      "source_id": "openai",
+      "product": "OpenAI API",
+      "category": "model",
+      "title": "Update Released OpenAI Ruby SDK 1.0 with stronger compatibility guarantees, improved Responses API types, support for named grader",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "published_at": "2026-11-21T00:00:00Z",
+      "source_body_hash": "76c06e1bfea698ff32deb264f24e5c16f3f0012a0779d05d51a18b6ccb984135",
+      "keywords": [],
+      "excerpt": "Update Released OpenAI Ruby SDK 1.0 with stronger compatibility guarantees, improved Responses API types, support for named graders, and removal of retired APIs.",
+      "version": null,
+      "release_type": "deprecation",
+      "content_hash": "86c8d0935d2b7b77c911811dbafe5cf437999d348114c948f9b5c4ff4aec0316",
+      "first_seen_at": "2026-12-08T10:59:24Z",
+      "updated_at": "2026-12-08T10:59:24Z",
       "revision_count": 0
     },
     {
@@ -17352,23 +17487,23 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
-      "items_in_window": 29,
+      "items_in_window": 32,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "claude": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
-      "items_in_window": 39,
+      "items_in_window": 38,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "gemini": {
       "status": "error",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
       "last_success_at": "2026-11-02T06:19:16Z",
       "error": "ValueError: No dated changelog entries found; parser requires review",
       "items_in_window": 16,
@@ -17376,138 +17511,138 @@
     },
     "transformers": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
-      "items_in_window": 17,
+      "items_in_window": 18,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "openai-agents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 17,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "claude-agent": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 37,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langgraph": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
-      "items_in_window": 50,
+      "items_in_window": 51,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "deepagents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 90,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "adk": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 12,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "microsoft": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 17,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "pydantic-ai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
-      "items_in_window": 44,
+      "items_in_window": 43,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "crewai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 30,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "mcp": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 4,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "a2a": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 0,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "llamaindex": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 2,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "qdrant": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 5,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langfuse": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
-      "items_in_window": 80,
+      "items_in_window": 78,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "promptfoo": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 11,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "ollama": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
       "items_in_window": 29,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "vllm": {
       "status": "ok",
-      "last_attempt_at": "2026-12-07T08:27:14Z",
-      "last_success_at": "2026-12-07T08:27:14Z",
+      "last_attempt_at": "2026-12-08T10:59:24Z",
+      "last_success_at": "2026-12-08T10:59:24Z",
       "error": null,
-      "items_in_window": 6,
+      "items_in_window": 5,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     }
   },
@@ -17516,9 +17651,10 @@
       "id": "2026-W49",
       "start": "2026-11-30",
       "end_exclusive": "2026-12-07",
-      "generated_at": "2026-12-07T08:27:14Z",
+      "generated_at": "2026-12-08T10:59:24Z",
       "item_ids": [
         "deepagents:470804121",
+        "openai:2026-12-06",
         "ollama:469980850",
         "crewai:469768318",
         "pydantic-ai:469745663",
@@ -17540,6 +17676,7 @@
         "langfuse:466634020",
         "pydantic-ai:466564556",
         "openai-agents:466015693",
+        "openai:2026-12-02",
         "langgraph:465425206",
         "openai-agents:465234836",
         "transformers:465143078",
@@ -17601,9 +17738,10 @@
       "id": "2026-W47",
       "start": "2026-11-16",
       "end_exclusive": "2026-11-23",
-      "generated_at": "2026-11-25T08:45:00Z",
+      "generated_at": "2026-12-08T10:59:24Z",
       "item_ids": [
         "transformers:453665914",
+        "openai:2026-11-21",
         "claude-agent:453281673",
         "deepagents:453272986",
         "deepagents:453241737",
@@ -18553,6 +18691,6 @@
       "undated_ids": []
     }
   ],
-  "last_attempt_at": "2026-12-07T08:27:14Z",
-  "last_success_at": "2026-12-07T08:27:14Z"
+  "last_attempt_at": "2026-12-08T10:59:24Z",
+  "last_success_at": "2026-12-08T10:59:24Z"
 }
