@@ -2,6 +2,187 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "adk:487279815",
+      "source_id": "adk",
+      "product": "Google ADK",
+      "category": "framework",
+      "title": "v1.40.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v1.40.0",
+      "published_at": "2026-12-18T01:52:40Z",
+      "source_body_hash": "e55005e3200e05fa25b314e7f7e28dad02bcbb3fa961ad3b35dbb6f73ab70d07",
+      "keywords": [
+        "gemini",
+        "gemini-flash-latest"
+      ],
+      "excerpt": "## 1.40.0 (2026-12-18) ### Security Hardening * **agents:** block `yaml` / `ruamel` deserialization entry points, internal ADK toggles, core dependency execution gadgets, and priva…",
+      "version": "v1.40.0",
+      "release_type": "release",
+      "content_hash": "335cbd8fe7202a653d144cca3499ef2c330cd2bc8df7cc48c52b3afe8b030310",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "deepagents:487183812",
+      "source_id": "deepagents",
+      "product": "Deep Agents",
+      "category": "framework",
+      "title": "langchain-quickjs==0.4.3",
+      "url": "https://github.com/langchain-ai/deepagents/releases/tag/langchain-quickjs%3D%3D0.4.3",
+      "published_at": "2026-12-17T23:44:13Z",
+      "source_body_hash": "26aea55fd4d9fe334c87d3ee1dd1213eb1daf887f71f73f47a3efb6e93e70ac6",
+      "keywords": [],
+      "excerpt": "### Bug Fixes - Clarified `eval` errors to explain when code has been cut off (#8359). Dependencies (4 changes) - `deepagents`: `>=0.7.49, < 0.8.0`…",
+      "version": "langchain-quickjs==0.4.3",
+      "release_type": "release",
+      "content_hash": "de97259aed90182ad544998d00268f5ab29ed0e07f060c9554d7b8f2f6ab28c2",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "adk:487164921",
+      "source_id": "adk",
+      "product": "Google ADK",
+      "category": "framework",
+      "title": "v2.17.1",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
+      "published_at": "2026-12-17T23:22:02Z",
+      "source_body_hash": "172c9ed94150fedf01f69affe6463cc440e154e442ced4d337a9beacaa5fc094",
+      "keywords": [
+        "gemini"
+      ],
+      "excerpt": "## 2.17.1 (2026-12-17) ### Highlights This release improves model observability and compatibility by propagating session IDs to LiteLLM proxies and expanding support for unversione…",
+      "version": "v2.17.1",
+      "release_type": "release",
+      "content_hash": "435841ff387f9db7ef16cdc32b7b5afe5c7391476c3474862cb3af3c69e294f2",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "langfuse:487120252",
+      "source_id": "langfuse",
+      "product": "Langfuse",
+      "category": "evaluation",
+      "title": "v4.101.0",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0",
+      "published_at": "2026-12-17T22:32:18Z",
+      "source_body_hash": "9a9d5ebfb339a8fe52b22542b3892866e50715dc48c19c120768a9c92a6ba671",
+      "keywords": [
+        "chat",
+        "gemini"
+      ],
+      "excerpt": "## What's Changed * fix(clickhouse): apply FINAL only to the table it is written on by @tomas-karnagel in https://github.com/langfuse/langfuse/pull/22351 * fix(shared): keep top-le…",
+      "version": "v4.101.0",
+      "release_type": "release",
+      "content_hash": "55ec00f605d3d2f89eb4efe35b87e35466658fd0dbfc4b503b5753c7f78f778a",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "ollama:487072293",
+      "source_id": "ollama",
+      "product": "Ollama",
+      "category": "deployment",
+      "title": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "published_at": "2026-12-17T22:05:01Z",
+      "source_body_hash": "35e124a501cc3299958149b6636d9af2243b67ed05af88cae3970ccb3ad33186",
+      "keywords": [
+        "qwen",
+        "qwen4"
+      ],
+      "excerpt": "## MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B…",
+      "version": "v0.40.24-rc2",
+      "release_type": "prerelease",
+      "content_hash": "b19c99433da82cfd64b958e9a86dcb49d51f31f9add0b96a0b073d919fbcebee",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "claude-agent:486909598",
+      "source_id": "claude-agent",
+      "product": "Claude Agent SDK",
+      "category": "framework",
+      "title": "v0.2.199",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199",
+      "published_at": "2026-12-17T19:27:35Z",
+      "source_body_hash": "6258ec1ac930e04e1c140f9aa92fe904521fb6b982ced83b8db835ac94b4b8a9",
+      "keywords": [
+        "claude-agent-sdk"
+      ],
+      "excerpt": "--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.199/ ```bash pip install claude-agent-sdk==0.2.199 ```",
+      "version": "v0.2.199",
+      "release_type": "release",
+      "content_hash": "5ed307cdb43f179bae6dd0ed8691ef4cb9dbc4f49854be6e4cd9604268746e82",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "langfuse:486372680",
+      "source_id": "langfuse",
+      "product": "Langfuse",
+      "category": "evaluation",
+      "title": "v4.100.0",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+      "published_at": "2026-12-17T12:56:57Z",
+      "source_body_hash": "dea98c52a3a25d4446ef18c5bb6b099382aafd6f62299fb0f081a4640378c76a",
+      "keywords": [
+        "chats",
+        "gemini-2.5-flash",
+        "gemini-2.5-pro"
+      ],
+      "excerpt": "## What's Changed ### Features * feat(billing): switch a migrated org to ClickHouse billing at its start by @Steffen911 in https://github.com/langfuse/langfuse/pull/21947 * feat(da…",
+      "version": "v4.100.0",
+      "release_type": "release",
+      "content_hash": "8c6519b160adb4448633fad4aa6f1fc4e0d98c13f8d0311844be34adc6b004ba",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "deepagents:486176241",
+      "source_id": "deepagents",
+      "product": "Deep Agents",
+      "category": "framework",
+      "title": "deepagents-code==0.2.27",
+      "url": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.27",
+      "published_at": "2026-12-17T10:16:20Z",
+      "source_body_hash": "e4890c84007dae18a8ec2da43c0319a70c98ffe66c5a817c12cd282ba142dc9b",
+      "keywords": [
+        "gpt-6-luna"
+      ],
+      "excerpt": "### Bug Fixes - Fix thread agent lookup to search past checkpoints that lack agent information. (#8569) - Update the default Auto classifier when…",
+      "version": "deepagents-code==0.2.27",
+      "release_type": "release",
+      "content_hash": "2a578828f5ad137eb3e904977365918ca6e01ac95fe3616b6ed52001572c7e26",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "mcp:https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
+      "source_id": "mcp",
+      "product": "MCP",
+      "category": "protocol",
+      "title": "The Official Swift SDK for MCP Reaches Tier 1",
+      "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
+      "published_at": "2026-12-17T09:00:00Z",
+      "source_body_hash": "03e20d97b11dc439d5aa223a921e53cc3be4f3463fe96dec3232628eb6fc75ce",
+      "keywords": [],
+      "excerpt": "The Swift SDK for MCP is now a Tier 1 SDK , as defined in our SDK tiering system. That puts Swift in good…",
+      "version": null,
+      "release_type": "update",
+      "content_hash": "199ddaf704b8df23a42dc6e00de2f661d1b27e79e202746fa5c741d3b8e295d5",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
       "id": "adk:485637647",
       "source_id": "adk",
       "product": "Google ADK",
@@ -24,6 +205,24 @@
       "content_hash": "cc20c96226f28b3c5098017b30f20cc96c7e724cffe7859f745d4df320bb65e1",
       "first_seen_at": "2026-12-17T06:01:30Z",
       "updated_at": "2026-12-17T06:01:30Z",
+      "revision_count": 0
+    },
+    {
+      "id": "claude:2026-12-17",
+      "source_id": "claude",
+      "product": "Claude Platform",
+      "category": "model",
+      "title": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. Se",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source_body_hash": "559c47a302dd2f2d3f6148241867771cc0295b69b2b094b33a76504cebd015fe",
+      "keywords": [],
+      "excerpt": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards…",
+      "version": null,
+      "release_type": "update",
+      "content_hash": "2904621b12fa54c9ea6826b4907f8bfb94320cec9822189c2cdc212934b9e4ea",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
       "revision_count": 0
     },
     {
@@ -3062,6 +3261,24 @@
       "content_hash": "9243d313e5590171717357d33e2e603b9dfd2235173eb0750988467806e1e606",
       "first_seen_at": "2026-11-25T08:45:00Z",
       "updated_at": "2026-11-25T08:45:00Z",
+      "revision_count": 0
+    },
+    {
+      "id": "claude:2026-11-24",
+      "source_id": "claude",
+      "product": "Claude Platform",
+      "category": "model",
+      "title": "We’ve added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguar",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-24-2026",
+      "published_at": "2026-11-24T00:00:00Z",
+      "source_body_hash": "2bc6980ae8866999b1f928f75500197c54a2f49e2b5640c232bc395e63bda2ba",
+      "keywords": [],
+      "excerpt": "We’ve added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for…",
+      "version": null,
+      "release_type": "feature",
+      "content_hash": "bdf4b3bf49dfb8157ac3d5217fee3402a4be88e1be638b736dad64be97a8383b",
+      "first_seen_at": "2026-12-18T05:32:18Z",
+      "updated_at": "2026-12-18T05:32:18Z",
       "revision_count": 0
     },
     {
@@ -19080,23 +19297,23 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 33,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "claude": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 42,
+      "items_in_window": 44,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "gemini": {
       "status": "error",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
       "last_success_at": "2026-11-02T06:19:16Z",
       "error": "ValueError: No dated changelog entries found; parser requires review",
       "items_in_window": 16,
@@ -19104,136 +19321,136 @@
     },
     "transformers": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 18,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "openai-agents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 18,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "claude-agent": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 39,
+      "items_in_window": 40,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langgraph": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 66,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "deepagents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 106,
+      "items_in_window": 107,
       "coverage": "GitHub Releases，最近 90 日；讀取 2 頁"
     },
     "adk": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 12,
+      "items_in_window": 13,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "microsoft": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 18,
+      "items_in_window": 16,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "pydantic-ai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 43,
+      "items_in_window": 42,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "crewai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 30,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "mcp": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 4,
+      "items_in_window": 5,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "a2a": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 0,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "llamaindex": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 2,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "qdrant": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 6,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langfuse": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
-      "items_in_window": 75,
+      "items_in_window": 77,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "promptfoo": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 10,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "ollama": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 28,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "vllm": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:01:30Z",
-      "last_success_at": "2026-12-17T06:01:30Z",
+      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_success_at": "2026-12-18T05:32:18Z",
       "error": null,
       "items_in_window": 6,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
@@ -19357,7 +19574,7 @@
       "id": "2026-W48",
       "start": "2026-11-23",
       "end_exclusive": "2026-11-30",
-      "generated_at": "2026-11-30T08:36:29Z",
+      "generated_at": "2026-12-18T05:32:18Z",
       "item_ids": [
         "ollama:461309308",
         "deepagents:461911967",
@@ -19386,6 +19603,7 @@
         "openai-agents:456262919",
         "deepagents:456244802",
         "openai:2026-11-24",
+        "claude:2026-11-24",
         "claude-agent:456072317",
         "openai-agents:455938272",
         "langfuse:455390954",
@@ -20350,6 +20568,6 @@
       "undated_ids": []
     }
   ],
-  "last_attempt_at": "2026-12-17T06:01:30Z",
-  "last_success_at": "2026-12-17T06:01:30Z"
+  "last_attempt_at": "2026-12-18T05:32:18Z",
+  "last_success_at": "2026-12-18T05:32:18Z"
 }
