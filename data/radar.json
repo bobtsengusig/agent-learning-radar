@@ -2,6 +2,145 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "crewai:488663620",
+      "source_id": "crewai",
+      "product": "CrewAI",
+      "category": "framework",
+      "title": "1.15.54",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54",
+      "published_at": "2026-12-19T01:12:48Z",
+      "source_body_hash": "f459d3dbbb33fcbaaf4df5be9903359a64cfada072caeb4fd8987a279843a23d",
+      "keywords": [],
+      "excerpt": "## What's Changed ### Bug Fixes - Fix import of crewai and crewai-tools on a default install ### Documentation - Update snapshot and changelog…",
+      "version": "1.15.54",
+      "release_type": "release",
+      "content_hash": "0d419aa13fcb51b2ed8216346ba494b29d437a87ae306dbf4ead5d9d3d9953f2",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
+      "id": "claude-agent:488486856",
+      "source_id": "claude-agent",
+      "product": "Claude Agent SDK",
+      "category": "framework",
+      "title": "v0.2.200",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200",
+      "published_at": "2026-12-18T21:18:44Z",
+      "source_body_hash": "2fd17b638ad1540c1eb109d39e702b9d07a8d9199718cd775fdc5547b96c6a7e",
+      "keywords": [
+        "claude-agent-sdk"
+      ],
+      "excerpt": "--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.200/ ```bash pip install claude-agent-sdk==0.2.200 ```",
+      "version": "v0.2.200",
+      "release_type": "release",
+      "content_hash": "3c65655c36828f364d10538aec042d1fa292f8742650a3d3a76f8050b6cebcd9",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
+      "id": "crewai:488294462",
+      "source_id": "crewai",
+      "product": "CrewAI",
+      "category": "framework",
+      "title": "1.15.53",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53",
+      "published_at": "2026-12-18T18:13:58Z",
+      "source_body_hash": "195231307e30fe08bf0daf967463d3c5c6903d48fc00ed168087b89596ba405e",
+      "keywords": [
+        "chat",
+        "gemini"
+      ],
+      "excerpt": "## What's Changed ### Features - Add optional `openpyxl` support for CrewAI. - Add optional `pdfplumber` support for CrewAI. - Move `instructor` into the…",
+      "version": "1.15.53",
+      "release_type": "release",
+      "content_hash": "7d462a8f4a773c2348f7385fd422a90e6150e687557655b8f6c73d4dca07e5c8",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
+      "id": "openai-agents:488212157",
+      "source_id": "openai-agents",
+      "product": "OpenAI Agents SDK",
+      "category": "framework",
+      "title": "v0.28.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "published_at": "2026-12-18T17:02:54Z",
+      "source_body_hash": "1c0004608102e3fd470d44727ae6d21a5f06dcae26353a64a8779230ee016fdb",
+      "keywords": [
+        "chat",
+        "gpt-4o-mini-tts",
+        "gpt-6",
+        "gpt-live-transcribe",
+        "gpt-realtime-2.1-mini"
+      ],
+      "excerpt": "## 0.28.0 (2026-12-18) ### Features * add an optional typed A2A client for Python agents (#6725) (80deee4) * add optional speech synthesis limits to…",
+      "version": "v0.28.0",
+      "release_type": "release",
+      "content_hash": "bef279526439809996d5a1d37ad3425db50c963479f8b1cc78ccec23884cacfe",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
+      "id": "langgraph:488150605",
+      "source_id": "langgraph",
+      "product": "LangGraph",
+      "category": "framework",
+      "title": "langgraph==1.3.5",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
+      "published_at": "2026-12-18T16:12:26Z",
+      "source_body_hash": "f1382629947f1aa1116d49abba2d5f1d9c8ca4aee4a0fe31a2fee5fa8a9fc1a8",
+      "keywords": [],
+      "excerpt": "Changes since 1.3.4 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)",
+      "version": "1.3.5",
+      "release_type": "release",
+      "content_hash": "3193dd7642a25856dd46696e88ca07bbc1d6a0b73136eb5f0fe79abc8fee4424",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
+      "id": "langgraph:488144049",
+      "source_id": "langgraph",
+      "product": "LangGraph",
+      "category": "framework",
+      "title": "langgraph-prebuilt==1.2.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+      "published_at": "2026-12-18T16:06:58Z",
+      "source_body_hash": "86e7fe4babe8715549dc6240a57af58e16c91d3a7ac1804e8bbf7c6a1ad3fd40",
+      "keywords": [],
+      "excerpt": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192)…",
+      "version": "prebuilt==1.2.0",
+      "release_type": "release",
+      "content_hash": "71bc93aea7d3c258810d83eb0958021fb871bf913b0efe4d178042564b437539",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
+      "id": "microsoft:488085709",
+      "source_id": "microsoft",
+      "product": "Microsoft Agent Framework",
+      "category": "framework",
+      "title": "python-1.29.0",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
+      "published_at": "2026-12-18T15:29:55Z",
+      "source_body_hash": "864c02417d9fe36c0a6b4a09b0ac302aa41c03eee24f764bd6295e0758255e1a",
+      "keywords": [
+        "claude"
+      ],
+      "excerpt": "### Added - **agent-framework-core**: Set token, cost, and time budgets on `AgentLoopMiddleware`. Use loop signals to direct autonomous runs and communicate when they should…",
+      "version": "python-1.29.0",
+      "release_type": "release",
+      "content_hash": "5869e52dded4c9e32f487078d5ee73bb5e44c674a13a8afd06115ad73baf6433",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
       "id": "adk:487279815",
       "source_id": "adk",
       "product": "Google ADK",
@@ -20,6 +159,47 @@
       "content_hash": "335cbd8fe7202a653d144cca3499ef2c330cd2bc8df7cc48c52b3afe8b030310",
       "first_seen_at": "2026-12-18T05:32:18Z",
       "updated_at": "2026-12-18T05:32:18Z",
+      "revision_count": 0
+    },
+    {
+      "id": "openai:2026-12-18",
+      "source_id": "openai",
+      "product": "OpenAI API",
+      "category": "model",
+      "title": "Feature · Model: gpt-live-1.2 · API: v1/live/sessions GPT-Live-1.2 accepts live video input during a voice conversation. Set `sess",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source_body_hash": "1538872e31934fc7fb6dfb1f03e4e9560c5bd9b56ec1817373979ae23c5e9cc5",
+      "keywords": [
+        "gpt-live-1.2"
+      ],
+      "excerpt": "Feature · Model: gpt-live-1.2 · API: v1/live/sessions GPT-Live-1.2 accepts live video input during a voice conversation. Set `session.model` to `gpt-live-1.2` and include video in…",
+      "version": null,
+      "release_type": "feature",
+      "content_hash": "39b0322cbcedcb793b860b587b25a5be40b139d869c5e37108793b819e7febe1",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 0
+    },
+    {
+      "id": "claude:2026-12-18",
+      "source_id": "claude",
+      "product": "Claude Platform",
+      "category": "model",
+      "title": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives th",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source_body_hash": "df9a39fffa4b434e320d058af9c9a76a09a6f3810dd077cc84d922187114ef07",
+      "keywords": [
+        "claude",
+        "claude.ai"
+      ],
+      "excerpt": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool…",
+      "version": null,
+      "release_type": "feature",
+      "content_hash": "c75b0d4fc4af24fd5ea07b75c73aacd841e9653c91275542160bf094ed7ae0e2",
+      "first_seen_at": "2026-12-19T05:23:31Z",
+      "updated_at": "2026-12-19T05:23:31Z",
       "revision_count": 0
     },
     {
@@ -87,7 +267,7 @@
       "product": "Ollama",
       "category": "deployment",
       "title": "v0.40.24",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
       "published_at": "2026-12-17T22:05:01Z",
       "source_body_hash": "35e124a501cc3299958149b6636d9af2243b67ed05af88cae3970ccb3ad33186",
       "keywords": [
@@ -95,12 +275,12 @@
         "qwen4"
       ],
       "excerpt": "## MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B…",
-      "version": "v0.40.24-rc2",
-      "release_type": "prerelease",
-      "content_hash": "b19c99433da82cfd64b958e9a86dcb49d51f31f9add0b96a0b073d919fbcebee",
+      "version": "v0.40.24",
+      "release_type": "release",
+      "content_hash": "b848a6e1b6c818d381bd9077875e2c5bc59e2ea0da033af9894f94d13b79114d",
       "first_seen_at": "2026-12-18T05:32:18Z",
-      "updated_at": "2026-12-18T05:32:18Z",
-      "revision_count": 0
+      "updated_at": "2026-12-19T05:23:31Z",
+      "revision_count": 1
     },
     {
       "id": "claude-agent:486909598",
@@ -19297,23 +19477,23 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
-      "items_in_window": 33,
+      "items_in_window": 34,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "claude": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
-      "items_in_window": 44,
+      "items_in_window": 45,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "gemini": {
       "status": "error",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
       "last_success_at": "2026-11-02T06:19:16Z",
       "error": "ValueError: No dated changelog entries found; parser requires review",
       "items_in_window": 16,
@@ -19321,136 +19501,136 @@
     },
     "transformers": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 18,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "openai-agents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
-      "items_in_window": 18,
+      "items_in_window": 19,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "claude-agent": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
-      "items_in_window": 40,
+      "items_in_window": 41,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langgraph": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
-      "items_in_window": 66,
+      "items_in_window": 68,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "deepagents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 107,
       "coverage": "GitHub Releases，最近 90 日；讀取 2 頁"
     },
     "adk": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 13,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "microsoft": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
-      "items_in_window": 16,
+      "items_in_window": 17,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "pydantic-ai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 42,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "crewai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
-      "items_in_window": 30,
+      "items_in_window": 32,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "mcp": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 5,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "a2a": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 0,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "llamaindex": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 2,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "qdrant": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 6,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langfuse": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 77,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "promptfoo": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 10,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "ollama": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 28,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "vllm": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:32:18Z",
-      "last_success_at": "2026-12-18T05:32:18Z",
+      "last_attempt_at": "2026-12-19T05:23:31Z",
+      "last_success_at": "2026-12-19T05:23:31Z",
       "error": null,
       "items_in_window": 6,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
@@ -20568,6 +20748,6 @@
       "undated_ids": []
     }
   ],
-  "last_attempt_at": "2026-12-18T05:32:18Z",
-  "last_success_at": "2026-12-18T05:32:18Z"
+  "last_attempt_at": "2026-12-19T05:23:31Z",
+  "last_success_at": "2026-12-19T05:23:31Z"
 }
