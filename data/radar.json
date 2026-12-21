@@ -2918,7 +2918,7 @@
       "title": "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organiza",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
       "published_at": "2026-11-30T00:00:00Z",
-      "source_body_hash": "71bd49d88f116b2018576a76f414443061068492e3823d34214c4347f7fc691d",
+      "source_body_hash": "7a40900fd73979e08078b1a990bfe62907237bacb0c6327a8d2cd78477d2950f",
       "keywords": [
         "claude",
         "claude-opus-4-8",
@@ -2928,10 +2928,10 @@
       "excerpt": "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects…",
       "version": null,
       "release_type": "deprecation",
-      "content_hash": "7ea995724572ccfb3b7ab0d9b7327a8a5a6451160b31027bba5e0b2d02857a64",
+      "content_hash": "fbab35e555bc01ce7d45dd3390bb788c1a9817386af2ac9d76fafc94e5e662ef",
       "first_seen_at": "2026-12-01T16:13:22Z",
-      "updated_at": "2026-12-01T16:13:22Z",
-      "revision_count": 0
+      "updated_at": "2026-12-21T05:50:12Z",
+      "revision_count": 1
     },
     {
       "id": "ollama:461309308",
@@ -11237,17 +11237,17 @@
       "title": "We’re resuming billing for refusals that arrive before any output when stop_details.category is \"bio\" , \"frontier_llm\" , or \"reaso",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#september-24-2026",
       "published_at": "2026-09-24T00:00:00Z",
-      "source_body_hash": "d46d0b84c898531a807cd6b39adda4cd5c03837f09ab05a1268343b20f556354",
+      "source_body_hash": "980e3c55881b9b459cf6b63e3ab1f70b973883008a6c8835029cf6d429cda230",
       "keywords": [
         "claude"
       ],
       "excerpt": "We’re resuming billing for refusals that arrive before any output when stop_details.category is \"bio\" , \"frontier_llm\" , or \"reasoning_extraction\" , the categories where we…",
       "version": null,
       "release_type": "update",
-      "content_hash": "92f0b044be6ad64f1c0a5d35bff19d45c0e3ed67f1e77d10dffacf894406ba5d",
+      "content_hash": "caa95b01a641499a0c391e54d1298ef2509fe0bb3221052bbc0da308f4f2e1e4",
       "first_seen_at": "2026-10-15T04:06:41Z",
-      "updated_at": "2026-10-28T05:51:31Z",
-      "revision_count": 1
+      "updated_at": "2026-12-21T05:50:12Z",
+      "revision_count": 2
     },
     {
       "id": "langgraph:395139002",
@@ -19525,23 +19525,23 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 34,
+      "items_in_window": 33,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "claude": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 45,
+      "items_in_window": 44,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "gemini": {
       "status": "error",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
       "last_success_at": "2026-11-02T06:19:16Z",
       "error": "ValueError: No dated changelog entries found; parser requires review",
       "items_in_window": 16,
@@ -19549,142 +19549,199 @@
     },
     "transformers": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 18,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "openai-agents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 19,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "claude-agent": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 41,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langgraph": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 68,
+      "items_in_window": 66,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "deepagents": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 106,
+      "items_in_window": 103,
       "coverage": "GitHub Releases，最近 90 日；讀取 2 頁"
     },
     "adk": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 13,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "microsoft": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 17,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "pydantic-ai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 43,
+      "items_in_window": 42,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "crewai": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 32,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "mcp": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 5,
       "coverage": "官方來源目前可回溯範圍，最近 90 日內；不保證完整歷史"
     },
     "a2a": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 0,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "llamaindex": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 2,
+      "items_in_window": 1,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "qdrant": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 6,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "langfuse": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 77,
+      "items_in_window": 74,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "promptfoo": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 10,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "ollama": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
       "items_in_window": 29,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     },
     "vllm": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:13:26Z",
-      "last_success_at": "2026-12-20T05:13:26Z",
+      "last_attempt_at": "2026-12-21T05:50:12Z",
+      "last_success_at": "2026-12-21T05:50:12Z",
       "error": null,
-      "items_in_window": 6,
+      "items_in_window": 5,
       "coverage": "GitHub Releases，最近 90 日；讀取 1 頁"
     }
   },
   "digests": [
+    {
+      "id": "2026-W51",
+      "start": "2026-12-14",
+      "end_exclusive": "2026-12-21",
+      "generated_at": "2026-12-21T05:50:12Z",
+      "item_ids": [
+        "pydantic-ai:489108525",
+        "ollama:488923813",
+        "crewai:488663620",
+        "claude-agent:488486856",
+        "crewai:488294462",
+        "openai-agents:488212157",
+        "langgraph:488150605",
+        "langgraph:488144049",
+        "microsoft:488085709",
+        "adk:487279815",
+        "openai:2026-12-18",
+        "claude:2026-12-18",
+        "deepagents:487183812",
+        "adk:487164921",
+        "langfuse:487120252",
+        "ollama:487072293",
+        "claude-agent:486909598",
+        "langfuse:486372680",
+        "deepagents:486176241",
+        "mcp:https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
+        "adk:485637647",
+        "claude:2026-12-17",
+        "claude-agent:485627773",
+        "pydantic-ai:485490632",
+        "claude-agent:485422246",
+        "claude-agent:485316106",
+        "langgraph:485223554",
+        "langgraph:485175130",
+        "claude:2026-12-16",
+        "microsoft:483780446",
+        "langgraph:483655910",
+        "langfuse:483298799",
+        "qdrant:483111685",
+        "claude-agent:482478788",
+        "openai:2026-12-15",
+        "claude:2026-12-15",
+        "deepagents:482469571",
+        "langgraph:482425155",
+        "deepagents:482423006",
+        "langgraph:482388597",
+        "ollama:482269899",
+        "deepagents:482267469",
+        "deepagents:482249803",
+        "openai-agents:482137177",
+        "deepagents:481983167",
+        "deepagents:481175301",
+        "openai:2026-12-14",
+        "claude:2026-12-14"
+      ],
+      "undated_ids": []
+    },
     {
       "id": "2026-W50",
       "start": "2026-12-07",
@@ -20796,6 +20853,6 @@
       "undated_ids": []
     }
   ],
-  "last_attempt_at": "2026-12-20T05:13:26Z",
-  "last_success_at": "2026-12-20T05:13:26Z"
+  "last_attempt_at": "2026-12-21T05:50:12Z",
+  "last_success_at": "2026-12-21T05:50:12Z"
 }
